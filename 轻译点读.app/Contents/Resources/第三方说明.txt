@@ -1,0 +1,8 @@
+中英翻译在本机运行。Mozilla Firefox Translations 模型基于 MPL 2.0 分发。
+英译中版本 2.2，中译英版本 2.1。模型原件的地址和 SHA-256 见 assets.json。
+模型和训练代码 https://github.com/mozilla/translations
+上游数据 https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records
+Bergamot Translator 使用 @browsermt/bergamot-translator 0.4.9 发布包内的原始 WASM 和 JavaScript 加载文件。
+项目 https://github.com/browsermt/bergamot-translator
+发布包 https://www.npmjs.com/package/@browsermt/bergamot-translator/v/0.4.9
+WASM 加载文件中的构建标识为 v0.4.5+4917c11。许可证全文见 MPL-2.0.txt 及 Bergamot-LICENSE.txt。
