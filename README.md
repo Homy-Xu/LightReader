@@ -4,10 +4,10 @@
 
 ## 克隆后直接启动
 
-在 Apple 芯片 Mac（macOS 14 或更新版本）上执行以下命令。仓库包含已编译的应用和两个方向的离线模型。私有仓库需要使用有访问权限的 GitHub 账号。
+在 Apple 芯片 Mac（macOS 14 或更新版本）上执行以下命令。仓库包含已编译的应用和两个方向的离线模型。可以直接通过 HTTPS 匿名克隆。
 
 ```sh
-git clone git@github.com:Homy-Xu/LightReader.git
+git clone https://github.com/Homy-Xu/LightReader.git
 cd LightReader
 open "./轻译点读.app"
 ```
@@ -36,3 +36,7 @@ open "./轻译点读.app"
 完整克隆已包含模型。脚本会按照 assets.json 验证 SHA-256，仅在模型缺失或校验失败时从 Mozilla 下载。引擎的加载代码和 WASM 已随源码附带。源码在当前 Mac 上构建对应芯片架构的程序。
 
 引擎和模型来源见「第三方说明.txt」。
+
+## 许可证
+
+轻译点读的原创代码采用 [Mozilla Public License 2.0](MPL-2.0.txt)。第三方引擎和模型的来源及许可见[第三方说明](第三方说明.txt)。
